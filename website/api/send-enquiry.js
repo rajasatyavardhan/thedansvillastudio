@@ -1,10 +1,23 @@
+const JOSH_CAMPAIGN_ID = "josh-dancetrotter-2027";
+const JOSH_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyfMz-QxH3NsVDm5B9x7gCX9Ibk-c4o-CTc_lW983HJHHC80QPY9GptaZ7K5D3LsHwY/exec";
+
 export default async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(405).json({ success: false, error: "Method not allowed" });
   }
 
+  const submission = req.body;
+  if (!submission || typeof submission !== "object" || Array.isArray(submission)) {
+    return res.status(400).json({ success: false, error: "Invalid submission" });
+  }
+  if (submission.website) {
+    return res.status(400).json({ success: false, error: "Invalid submission" });
+  }
+  const scriptUrl = submission.campaignId === JOSH_CAMPAIGN_ID
+    ? JOSH_SCRIPT_URL
+    : process.env.GOOGLE_SCRIPT_URL;
+
   try {
-    const scriptUrl = process.env.GOOGLE_SCRIPT_URL;
 
     if (!scriptUrl) {
       return res.status(500).json({
@@ -18,22 +31,14 @@ export default async function handler(req, res) {
       headers: {
         "Content-Type": "text/plain;charset=utf-8"
       },
-      body: JSON.stringify(req.body)
+      body: JSON.stringify(submission)
     });
 
-    const text = await response.text();
-
-    let result;
-    try {
-      result = JSON.parse(text);
-    } catch {
-      result = { success: response.ok, raw: text };
-    }
-
-    if (!response.ok || result.success === false) {
-      return res.status(500).json({
+    const result = await response.json().catch(() => null);
+    if (!response.ok || result?.success !== true) {
+      return res.status(502).json({
         success: false,
-        error: result.error || "Google Apps Script failed"
+        error: "The registration service did not confirm this submission."
       });
     }
 

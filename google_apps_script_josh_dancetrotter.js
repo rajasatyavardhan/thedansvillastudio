@@ -5,7 +5,7 @@
  * Collects interest/registrations from the homepage
  * popup, sticky banner, and floating button for the
  * "Josh — The Dancetrotter" student showcase
- * (Saturday, January 30, 2027 — batches start September).
+ * (Sunday, January 24, 2027 at Kailash Mital Theatre, Carleton University, Ottawa).
  *
  * This is intentionally a SEPARATE Google Sheet from the
  * regular enquiry form / student profile form, so Josh
@@ -144,7 +144,7 @@ function sendMasterEmail_(data, receivedAt) {
     </tr>
   `).join("");
 
-  const masterWaText = "Hi " + (data.name || "there") + ", thanks for registering interest in JOSH — The Dancetrotter! Let's get you into a batch starting in September.";
+  const masterWaText = "Hi " + (data.name || "there") + ", thanks for registering interest in JOSH — The Dancetrotter! I’ll be in touch with next steps.";
   const masterWa = data.phone ? buildWaLink_(sanitizePhoneForWa_(data.phone), masterWaText) : "";
 
   const html = `
@@ -152,7 +152,7 @@ function sendMasterEmail_(data, receivedAt) {
       <div style="max-width:760px;margin:0 auto;border:1px solid #F0DFA6;border-radius:12px;overflow:hidden;">
         <div style="background:#111827;color:#FFD700;padding:18px 20px;">
           <h2 style="margin:0;">🎬 New JOSH — The Dancetrotter Registration</h2>
-          <p style="margin:6px 0 0;color:#FFD700;">Saturday, January 30, 2027 · Batches start September</p>
+          <p style="margin:6px 0 0;color:#FFD700;">Sunday, January 24, 2027 · Kailash Mital Theatre, Carleton University, Ottawa</p>
         </div>
         <div style="padding:20px;">
           <table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width:100%;font-family:Arial,sans-serif;border:1px solid #F0DFA6;">${tableRows}</table>
@@ -181,7 +181,7 @@ function sendCustomerEmail_(data) {
         </div>
         <div style="padding:20px;">
           <p>Hi ${escapeHtml_(data.name || "there")},</p>
-          <p>Thanks for registering your interest in <b>JOSH — The Dancetrotter</b>, our students' dance showcase on <b>Saturday, January 30, 2027</b>. Batches start <b>September</b> — Chaitanya Master will reach out shortly with batch timing and next steps.</p>
+          <p>Thanks for registering your interest in <b>JOSH — The Dancetrotter</b>, our students' dance showcase on <b>Sunday, January 24, 2027</b> at <b>Kailash Mital Theatre, Carleton University, Ottawa</b>. Chaitanya Master will reach out with next steps.</p>
           <p>For faster help, you can also message Master directly: <a href="https://wa.me/${MASTER_WHATSAPP_NUMBER}" style="color:#128C7E;font-weight:bold;">WhatsApp</a> or call <b>${escapeHtml_(STUDIO_PHONE)}</b>.</p>
           <p style="margin-top:18px;"><b>${escapeHtml_(STUDIO_NAME)}</b><br><a href="${STUDIO_WEBSITE}" style="color:#B8860B;">${escapeHtml_(STUDIO_WEBSITE)}</a></p>
         </div>
