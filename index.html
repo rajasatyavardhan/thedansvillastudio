@@ -38,9 +38,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Dansvilla Studio | Bollywood & Freestyle Dance Classes in Barrhaven, Nepean</title>
-<meta name="description" content="Join The Dansvilla Studio in Barrhaven/Nepean for Bollywood Burst, Freestyle Freak, Desi Diva, Mom & Me, kids, teens and adults dance classes, studio rentals, workshops and private event choreography in Ottawa.">
+<meta name="description" content="Join The Dansvilla Studio in Barrhaven/Nepean for Bollywood Burst, Freestyle Freak, Desi Diva, Mom & Me, kids, teens and adults dance classes, workshops and private event choreography in Ottawa.">
 <meta property="og:title" content="The Dansvilla Studio | Dance Classes in Barrhaven, Nepean">
-<meta property="og:description" content="Bollywood Burst, Freestyle Freak, Desi Diva, Mom & Me, kids, teens and adults dance classes, studio rentals and private event choreography in Ottawa.">
+<meta property="og:description" content="Bollywood Burst, Freestyle Freak, Desi Diva, Mom & Me, kids, teens and adults dance classes, workshops and private event choreography in Ottawa.">
 <meta property="og:image" content="https://www.thedansvillastudio.com/preview.jpg">
 <meta property="og:url" content="https://www.thedansvillastudio.com/">
 <meta property="og:type" content="website">
@@ -3078,9 +3078,15 @@ nav{min-height:82px !important;}
 .dv-v64-event h3{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(2rem,4vw,3rem);color:#ffd700;margin:8px 0 12px;letter-spacing:1px}
 .dv-v64-event p{line-height:1.7;color:rgba(255,255,255,.82);margin:0 0 16px}
 .dv-v64-event .dv-v60-submit{width:100%}
-.dv-v64-past{margin-top:28px;border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.035);box-shadow:none}
-.dv-v64-past h3{color:#fff;font-size:2rem}
-.dv-v64-past img{max-height:260px}
+.dv-v64-past-events{margin-top:32px;scroll-margin-top:130px}
+.dv-v64-past-events > h3{font-family:'Bebas Neue',Impact,sans-serif;font-size:2rem;letter-spacing:1px;color:#fff;margin:0 0 12px}
+.dv-v64-past{grid-template-columns:minmax(0,260px) minmax(0,1fr);border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.035);box-shadow:none}
+.dv-v64-past h4{font-family:'Bebas Neue',Impact,sans-serif;color:#fff;font-size:2rem;letter-spacing:1px;margin:8px 0 12px}
+.dv-v64-past p{margin-bottom:0}
+/* Frame the thank-you artwork above its old feedback banner. */
+.dv-v64-memory-image{width:100%;max-width:260px;aspect-ratio:1024/950;border-radius:14px;overflow:hidden}
+.dv-v64-past .dv-v64-memory-image img{display:block;height:auto;max-height:none;border-radius:0}
+.dv-v60-card[href]{text-decoration:none}
 .dv-v64-label{font-size:.72rem;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:#ffd700}
 .dv-v64-past .dv-v64-label{color:rgba(255,255,255,.65)}
 .dv-v64-events button:focus-visible,.dv-v60-card:focus-visible{outline:3px solid #00f5ff;outline-offset:4px}
@@ -3107,7 +3113,7 @@ nav{min-height:82px !important;}
     <li><a href="#showcase-events">Events</a></li>
     <li><a href="#events">Occasions</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#studio-rentals">Rentals</a></li>
+    <li><a href="#studio-space">Our Studio</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button class="hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
@@ -3132,7 +3138,7 @@ nav{min-height:82px !important;}
   <a href="#showcase-events" onclick="document.getElementById('mobileMenu').classList.remove('open')">Events</a>
   <a href="#events" onclick="document.getElementById('mobileMenu').classList.remove('open')">Occasions</a>
   <a href="#about" onclick="document.getElementById('mobileMenu').classList.remove('open')">About</a>
-  <a href="#studio-rentals" onclick="document.getElementById('mobileMenu').classList.remove('open')">Rentals</a>
+  <a href="#studio-space" onclick="document.getElementById('mobileMenu').classList.remove('open')">Our Studio</a>
   <a href="#contact" onclick="document.getElementById('mobileMenu').classList.remove('open')">Contact</a>
 </div>
 <section id="hero" class="hero-clean">
@@ -3616,24 +3622,23 @@ document.addEventListener('DOMContentLoaded', function () {
   <div class="container enquiry-wrap">
     <div class="section-label">Register / Enquire</div>
     <h2 class="section-title">FIND YOUR BEST BATCH</h2>
-    <p class="section-sub">Choose what you need and we’ll guide you to the right class, plan, rental slot, or event option. No payment is collected here.</p>
+    <p class="section-sub">Choose what you need and we’ll guide you to the right class, plan, or event option. No payment is collected here.</p>
 
     <div class="enquiry-layout">
       <div class="enquiry-copy">
         <div class="enquiry-mini-tag">✨ Smart Enquiry Form</div>
         <h3>One form. Right details. Faster reply.</h3>
-        <p>The form changes based on what you choose: dance class, Mom & Me batch, 2-course combo, family/duo, studio rental, private event, or guidance.</p>
+        <p>The form changes based on what you choose: dance class, Mom & Me batch, 2-course combo, family/duo, private event, or guidance.</p>
         <div class="smart-form-intro">
           <span class="smart-form-pill">🎬 Classes</span>
           <span class="smart-form-pill">👩‍👧 Mom & Me</span>
           <span class="smart-form-pill">🔥 Combos</span>
           <span class="smart-form-pill">👯 Family / Duo</span>
-          <span class="smart-form-pill">🏢 Rentals</span>
         </div>
         <div class="enquiry-points">
           <div class="enquiry-point"><span>🎬</span><div><strong>Class registration</strong><small>Bollywood Burst, Freestyle Freak, Desi Diva and Mom & Me batch enquiries.</small></div></div>
           <div class="enquiry-point"><span>🏆</span><div><strong>Plan guidance</strong><small>Monthly, 3-month best value, 2-course combo and family/duo options.</small></div></div>
-          <div class="enquiry-point"><span>🏢</span><div><strong>Rentals & events</strong><small>Studio space rental, workshops, sangeeths and private choreography.</small></div></div>
+          <div class="enquiry-point"><span>🏢</span><div><strong>Private events</strong><small>Workshops, sangeeths and private choreography.</small></div></div>
         </div>
       </div>
 
@@ -3652,7 +3657,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <option value="Mom & Me Batch">Mom &amp; Me Batch</option>
                 <option value="2-Course Combo">2-Course Combo</option>
                 <option value="Family / Duo Joining">Family / Duo Joining</option>
-                <option value="Studio Space Rental">Studio Space Rental</option>
+                <!-- <option value="Studio Space Rental">Studio Space Rental</option> -->
                 <option value="Private Event / Workshop">Private Event / Workshop</option>
                 <option value="Not Sure — Need Guidance">Not Sure — Need Guidance</option>
               </select>
@@ -3889,6 +3894,7 @@ document.addEventListener('DOMContentLoaded', function () {
               </div>
             </div>
 
+            <!-- Studio rentals paused. Restore this form mode and the rental options together.
             <div class="form-mode-box" data-form-mode="rental">
               <div class="form-mode-title">🏢 Studio Space Rental</div>
               <div class="form-mode-desc">For dance practice, fitness/yoga, workshops, photography and private-use rental enquiries.</div>
@@ -3901,6 +3907,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 <div class="enquiry-field full"><label for="rentalDuration">Duration Needed *</label><select id="rentalDuration" name="rentalDuration"><option value="" selected disabled>Select duration</option><option>1 hour</option><option>2 hours</option><option>3 hours</option><option>4+ hours</option><option>Bulk booking / recurring</option><option>Not sure</option></select></div>
               </div>
             </div>
+
+            -->
 
             <div class="form-mode-box" data-form-mode="event">
               <div class="form-mode-title">🎉 Private Event / Workshop</div>
@@ -3918,13 +3926,13 @@ document.addEventListener('DOMContentLoaded', function () {
               <div class="form-mode-desc">For parents/students who want Master to suggest the right class, batch or plan.</div>
               <div class="form-mode-grid">
                 <div class="enquiry-field"><label for="guidanceAge">Student Age / Group *</label><input id="guidanceAge" name="guidanceAge" type="text" placeholder="Example: 5 yrs / Teen / Adult"></div>
-                <div class="enquiry-field"><label for="guidanceInterest">Interest *</label><select id="guidanceInterest" name="guidanceInterest"><option value="" selected disabled>Select interest</option><option>Dance classes</option><option>Pricing / plan help</option><option>Studio rental</option><option>Private event</option><option>Not sure</option></select></div>
+                <div class="enquiry-field"><label for="guidanceInterest">Interest *</label><select id="guidanceInterest" name="guidanceInterest"><option value="" selected disabled>Select interest</option><option>Dance classes</option><option>Pricing / plan help</option><!-- <option>Studio rental</option> --><option>Private event</option><option>Not sure</option></select></div>
               </div>
             </div>
 
             <div class="enquiry-field full">
               <label for="leadMessage">Message <span class="optional-label">optional</span></label>
-              <textarea id="leadMessage" name="message" placeholder="Tell us anything important: experience level, preferred dates, rental hours, event date, or questions."></textarea>
+              <textarea id="leadMessage" name="message" placeholder="Tell us anything important: experience level, preferred dates, event date, or questions."></textarea>
             </div>
           </div>
           <input type="hidden" name="pageUrl" id="leadPageUrl">
@@ -4093,21 +4101,26 @@ document.addEventListener('DOMContentLoaded', function () {
 <section id="showcase-events" class="dv-v64-events" aria-labelledby="dvV64EventsTitle">
   <h2 id="dvV64EventsTitle">Events at Dansvilla</h2>
   <article class="dv-v64-event" aria-labelledby="dvV64JoshTitle">
-    <img src="josh-dancetrotter-flyer.jpg?v=60" alt="JOSH — The Dancetrotter showcase flyer" loading="lazy">
+    <img src="josh-dancetrotter-flyer.jpg?v=20270124" alt="JOSH — The Dancetrotter showcase flyer" loading="lazy">
     <div><span class="dv-v64-label">Upcoming · Student Showcase</span>
       <h3 id="dvV64JoshTitle">JOSH — The Dancetrotter</h3>
-      <p><strong>January 30, 2027 · The Dansvilla Studio</strong><br>Our next student showcase. Watch the teaser and register your interest.</p>
-      <button type="button" class="dv-v60-submit" data-open-event="josh">Watch Teaser / Register Interest</button>
+      <p><strong><time datetime="2027-01-24">Sunday, January 24, 2027</time><br>Kailash Mital Theatre, Carleton University, Ottawa</strong><br>A student dance showcase celebrating Indian culture and cinema.</p>
+      <button type="button" class="dv-v60-submit" data-open-event="josh">Register Interest</button>
     </div>
   </article>
-  <article class="dv-v64-event dv-v64-past" aria-labelledby="dvV64HaiTitle">
-    <img src="hai-garmi-thank-you-feedback.png?v=62" alt="Hai Garmi thank-you poster" loading="lazy">
-    <div><span class="dv-v64-label">Past Event · Thank You</span>
-      <h3 id="dvV64HaiTitle">Hai Garmi — Thank You ❤️</h3>
-      <p>Our first big showcase became something special because of everyone who joined us. Thank you for the cheers, smiles, and unforgettable memories.</p>
-      <button type="button" class="dv-v60-secondary" data-open-event="hai">Share Feedback</button>
-    </div>
-  </article>
+  <section id="past-events" class="dv-v64-past-events" aria-labelledby="pastEventsTitle">
+    <h3 id="pastEventsTitle">Past Events</h3>
+    <article class="dv-v64-event dv-v64-past" aria-labelledby="dvV64HaiTitle">
+      <div class="dv-v64-memory-image">
+        <img src="hai-garmi-thank-you-feedback.png?v=62" alt="Hai Garmi thank-you artwork" width="1024" height="1536" loading="lazy">
+      </div>
+      <div>
+        <span class="dv-v64-label">Summer Dance Showcase · September 19, 2026</span>
+        <h4 id="dvV64HaiTitle">Hai Garmi — Thank You</h4>
+        <p>Our first big showcase became something special because of everyone who joined us. Thank you for the cheers, smiles, and unforgettable memories.</p>
+      </div>
+    </article>
+  </section>
 </section>
 
 <section id="events">
@@ -4222,16 +4235,15 @@ document.addEventListener('DOMContentLoaded', function () {
 </section>
 
 <!-- ── STUDIO SPACE ── -->
-<section id="studio-space">
+<section id="studio-space" aria-labelledby="studioSpaceTitle">
   <div class="container">
-    <div class="section-label">Studio Space</div>
-    <h2 class="section-title">INSIDE THE DANSVILLA STUDIO</h2>
+    <h2 class="section-title" id="studioSpaceTitle">OUR STUDIO</h2>
     <p class="section-sub">A bright, energetic space designed for classes, rehearsals, workshops and stage-ready choreography.</p>
     <div class="studio-space-grid">
-      <div class="studio-space-card"><img src="https://drive.google.com/thumbnail?id=1Iqq-qXuFaEIOZMvtlgW65ivSJIWrXXCw&sz=w1000" alt="Mirror view"><div class="studio-space-label">Mirror View</div></div>
-      <div class="studio-space-card"><img src="https://drive.google.com/thumbnail?id=1RqEICYkODy3E7N2xExQ9plMFm3ORwjlc&sz=w1000" alt="Entrance view"><div class="studio-space-label">Entrance View</div></div>
-      <div class="studio-space-card"><img src="https://drive.google.com/thumbnail?id=192HeCEk65JCsXxLpCpxchm_7eTbUDnPY&sz=w1000" alt="Backdrop setup"><div class="studio-space-label">Backdrop Setup</div></div>
-      <div class="studio-space-card"><img src="https://drive.google.com/thumbnail?id=150B6EW7ZRE5kFZUono2RCa-va3EQG3Qo&sz=w1000" alt="Studio corner"><div class="studio-space-label">Studio Corner</div></div>
+      <div class="studio-space-card"><img src="studio-mirror.png" loading="lazy" alt="Mirror view"><div class="studio-space-label">Mirror View</div></div>
+      <div class="studio-space-card"><img src="studio-entrance.png" loading="lazy" alt="Entrance view"><div class="studio-space-label">Entrance View</div></div>
+      <div class="studio-space-card"><img src="studio-backdrop.png" loading="lazy" alt="Backdrop setup"><div class="studio-space-label">Backdrop Setup</div></div>
+      <div class="studio-space-card"><img src="studio-corner.png" loading="lazy" alt="Studio corner"><div class="studio-space-label">Studio Corner</div></div>
     </div>
     <div class="studio-album-cta">
       <a href="https://drive.google.com/drive/folders/1vPqDICpLXbRhiAbvOXIcTo7nlFMpYgZO" target="_blank" rel="noopener" class="btn-outline">View Studio Photos Album</a>
@@ -4240,7 +4252,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </section>
 
 
-<!-- ── STUDIO SPACE RENTALS ── -->
+<!-- Studio rentals paused. This block can be restored when bookings resume.
 <section id="studio-rentals">
   <div class="container rental-wrap">
     <div class="section-label">Studio Space Rentals</div>
@@ -4291,6 +4303,8 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
   </div>
 </section>
+
+-->
 
 <!-- ── CONTACT ── -->
 <section id="contact">
@@ -4457,7 +4471,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <a href="#google-reviews">Reviews</a>
     <a href="#events">Occasions</a>
     <a href="#about">About</a>
-    <a href="#studio-rentals">Rentals</a>
+    <a href="#studio-space">Our Studio</a>
     <a href="#contact">Contact</a>
   </div>
   <div class="footer-social-links">
@@ -4985,7 +4999,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if(p === 'mom-me') openForm('Mom & Me Batch', {}, 'Mom & Me Batch selected. Add mother contact details and child details.');
       if(p === 'combo') openForm('2-Course Combo', {}, '2-Course Combo selected. Choose two different courses.');
       if(p === 'family') openForm('Family / Duo Joining', {}, 'Family / Duo selected. Add both participants below.');
-      if(p === 'rental') openForm('Studio Space Rental', {}, 'Studio rental selected. Share date, time, duration and purpose.');
+      // if(p === 'rental') openForm('Studio Space Rental', {}, 'Studio rental selected. Share date, time, duration and purpose.');
       if(p === 'event') openForm('Private Event / Workshop', {}, 'Private event / workshop selected. Add event details below.');
       if(p === 'guidance') openForm('Not Sure — Need Guidance', {}, 'Guidance selected. Master can suggest the right option.');
       return;
@@ -5163,7 +5177,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-<!-- DANSVILLA UPDATE V62: Hai Garmi thank-you + short event feedback popup with final poster; JOSH stays active -->
+<!-- JOSH registration and events picker -->
 <style>
   .dv-v60-campaign-bar{
     position:fixed; top:66px; left:50%; transform:translateX(-50%); z-index:9997;
@@ -5252,86 +5266,43 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <script>
 (function(){
-  const HAI_SCRIPT='https://script.google.com/macros/s/AKfycbxgtJSqKmPyBPzLmxxCKIuFdfxYF5yrKLVxNcoqfx1A0XUlb3lfbSi1Tc_ZW_Fmjd0Tcw/exec';
   const JOSH_SCRIPT='https://script.google.com/macros/s/AKfycbyfMz-QxH3NsVDm5B9x7gCX9Ibk-c4o-CTc_lW983HJHHC80QPY9GptaZ7K5D3LsHwY/exec';
   const modal=document.getElementById('dvV60Modal');
   const content=document.getElementById('dvV60Content');
   const close=document.getElementById('dvV60Close');
-  let currentView='';
 
   const JOSH={
     label:'JOSH — The Dancetrotter', short:'JOSH', icon:'🎬',
     campaignId:'josh-dancetrotter-2027',
-    date:'Showcase January 30, 2027', place:'The Dansvilla Studio',
+    date:'Sunday, January 24, 2027', place:'Kailash Mital Theatre, Carleton University, Ottawa',
     title:'JOSH — The Dancetrotter', pill:'Upcoming · Student Showcase · Register Interest',
-    desc:'Watch the JOSH teaser and register your interest without leaving this page.',
-    video:'josh-dancetrotter-teaser.mp4?v=60', flyer:'josh-dancetrotter-flyer.jpg?v=60', script:JOSH_SCRIPT,
+    desc:'A student dance showcase celebrating Indian culture and cinema.',
+    flyer:'josh-dancetrotter-flyer.jpg?v=20270124', script:JOSH_SCRIPT,
     submitText:'Register Interest'
   };
 
   function esc(v){ return String(v||'').replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m])); }
   function showModal(){ modal.classList.add('show'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
-  function hideModal(){ stopVideos(); modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; currentView=''; }
-  function stopVideos(){ modal.querySelectorAll('video').forEach(v=>{try{v.pause(); v.currentTime=0; v.muted=true;}catch(e){}}); }
+  function hideModal(){ modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
 
   function showPicker(){
-    stopVideos(); currentView='picker';
     content.innerHTML=`
       <div class="dv-v60-picker">
         <h3>Events at Dansvilla</h3>
         <p>Choose where you want to go next.</p>
         <div class="dv-v60-cards">
           <button type="button" class="dv-v60-card dv-v64-active" data-open-event="josh">
-            <img src="josh-dancetrotter-flyer.jpg?v=60" alt="JOSH flyer" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=&quot;dv-v60-emoji&quot;>🎬</div>')">
-            <span class="dv-v64-label">Upcoming · Student Showcase</span><strong>JOSH — The Dancetrotter</strong><span>Watch the teaser and register your interest for the upcoming showcase.</span>
+            <img src="josh-dancetrotter-flyer.jpg?v=20270124" alt="JOSH flyer" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=&quot;dv-v60-emoji&quot;>🎬</div>')">
+            <span class="dv-v64-label">Upcoming · Student Showcase</span><strong>JOSH — The Dancetrotter</strong><span>Sunday, January 24, 2027 · Kailash Mital Theatre</span>
           </button>
-          <button type="button" class="dv-v60-card" data-open-event="hai">
-            <img src="hai-garmi-thank-you-feedback.png?v=62" alt="Hai Garmi memories" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=&quot;dv-v60-emoji&quot;>🌞</div>')">
-            <span class="dv-v64-label">Past Event</span><strong>Hai Garmi — Thank You</strong><span>Thank you for being part of it. Share Feedback.</span>
-          </button>
+          <a href="#past-events" class="dv-v60-card" data-close-event>
+            <span class="dv-v60-emoji" aria-hidden="true">🌞</span>
+            <span class="dv-v64-label">Past Events</span><strong>Hai Garmi — Thank You</strong>
+          </a>
           <button type="button" class="dv-v60-card" data-explore="1">
             <div class="dv-v60-emoji">✨</div>
-            <strong>Explore Website</strong><span>Go to classes, pricing, rentals, photos, reviews, and enquiries.</span>
+            <strong>Explore Website</strong><span>Go to classes, pricing, studio photos, reviews, and enquiries.</span>
           </button>
-        </div>
-      </div>`;
-    showModal();
-  }
-
-  function openHaiThanks(){
-    stopVideos(); currentView='event';
-    content.innerHTML=`
-      <div class="dv-v60-teaser">
-        <div class="dv-v60-media">
-          <img class="dv-v60-photo" src="hai-garmi-thank-you-feedback.png?v=62" alt="Hai Garmi event memories" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=&quot;dv-v60-photo&quot; style=&quot;display:flex;align-items:center;justify-content:center;min-height:280px;font-size:4rem;&quot;>🌞</div>')">
-        </div>
-        <div class="dv-v60-info">
-          <div class="dv-v60-pill">🌞 Past Event · Thank You · Hai Garmi</div>
-          <h2 class="dv-v60-title">Thank You for making Hai Garmi what it became.</h2>
-          <div class="dv-v60-thanks">
-            <p><strong>Hai Garmi was not just a show — it became a memory because of you.</strong></p>
-            <p>Your cheers, smiles, love and presence made our first big event truly heartwarming for The Dansvilla Studio family.</p>
-            <p>From Chaitanya Master and the Dansvilla team, thank you for showing up, celebrating our dancers, and filling the room with unforgettable energy.</p>
-          </div>
-          <form class="dv-v60-form" data-hai-feedback novalidate>
-            <div class="dv-v60-form-title">Share one quick Hai Garmi memory</div>
-            <div class="dv-v60-form-note">Your honest rating and words help us celebrate this event and improve the next one.</div>
-            <input class="dv-v60-hidden" type="text" name="website" autocomplete="off" tabindex="-1">
-            <div class="dv-v60-form-row">
-              <div class="dv-v60-field"><label>Your Name *</label><input name="name" type="text" autocomplete="name" required></div>
-              <div class="dv-v60-field"><label>Rating *</label><select name="rating" required><option value="">Select rating</option><option value="5">5 — Loved it</option><option value="4">4 — Very good</option><option value="3">3 — Good</option><option value="2">2 — Could be better</option><option value="1">1 — Needs improvement</option></select></div>
-            </div>
-            <div class="dv-v60-field"><label>Your message / favourite moment *</label><textarea name="message" placeholder="Tell us one moment, feeling, or suggestion from Hai Garmi" required></textarea></div>
-            <div class="dv-v60-form-row">
-              <div class="dv-v60-field"><label>Testimonial display name</label><input name="testimonialName" type="text" placeholder="Example: Priya S. / Parent / Your name"></div>
-              <div class="dv-v60-field"><label>Can we share your words? *</label><select name="canShareTestimonial" required><option value="">Select one</option><option value="Yes, you can share this as a testimonial">Yes, you can share this</option><option value="No, keep it private feedback only">No, keep it private</option></select></div>
-            </div>
-            <div class="dv-v60-field"><label>Upload event photos (optional)</label><input name="photoFiles" type="file" accept="image/*" multiple><div class="dv-v60-upload-note">Optional: upload up to 3 photos, 4 MB each. For videos or many photos, use WhatsApp below.</div></div>
-            <a class="dv-v60-wa-share" href="https://wa.me/16132189417?text=Hi%20Chaitanya%20Master%2C%20I%20want%20to%20share%20my%20Hai%20Garmi%20photos%20and%20videos." target="_blank" rel="noopener">Send Photos / Videos on WhatsApp</a>
-            <div class="dv-v60-status" data-status></div>
-            <button type="submit" class="dv-v60-submit">Send Hai Garmi Feedback</button>
-          </form>
-          <button type="button" class="dv-v60-secondary" data-show-picker>See All Events</button>
         </div>
       </div>`;
     showModal();
@@ -5352,12 +5323,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function openJosh(){
     const ev=JOSH;
-    stopVideos(); currentView='event';
     content.innerHTML=`
       <div class="dv-v60-teaser">
         <div class="dv-v60-media">
-          <video class="dv-v60-video" src="${ev.video}" poster="${ev.flyer}" muted playsinline loop controls></video>
-          <button type="button" class="dv-v60-sound" data-sound>🔊 Tap for Sound</button>
+          <img class="dv-v60-photo" src="${ev.flyer}" alt="JOSH — The Dancetrotter showcase poster" width="1254" height="1254">
         </div>
         <div class="dv-v60-info">
           <div class="dv-v60-pill">${ev.icon} ${esc(ev.pill)}</div>
@@ -5382,7 +5351,7 @@ document.addEventListener('DOMContentLoaded', function () {
     showModal();
   }
 
-  function openEvent(kind){ if(kind==='hai') openHaiThanks(); else if(kind==='josh') openJosh(); }
+  function openEvent(kind){ if(kind==='josh') openJosh(); }
 
   function showStatus(form,type,msg){
     const box=form.querySelector('[data-status]');
@@ -5401,85 +5370,6 @@ document.addEventListener('DOMContentLoaded', function () {
     data.originalMessage=originalNotes;
     data.message=lines.join('\n');
     return data;
-  }
-
-  function buildHaiFeedbackMessage(data){
-    const displayName=String(data.testimonialName||data.name||'').trim();
-    const lines=[];
-    lines.push('HAI GARMI EVENT FEEDBACK');
-    lines.push('Rating: '+data.rating+'/5');
-    lines.push('Message / favourite moment: '+String(data.message||'').trim());
-    lines.push('Testimonial display name: '+(displayName||'Not provided'));
-    lines.push('Permission to share: '+(data.canShareTestimonial||'Not answered'));
-    return lines.join('\n');
-  }
-
-  function readFileAsDataUrl(file){
-    return new Promise((resolve,reject)=>{
-      const reader=new FileReader();
-      reader.onload=()=>resolve(String(reader.result||''));
-      reader.onerror=()=>reject(new Error('Could not read photo: '+file.name));
-      reader.readAsDataURL(file);
-    });
-  }
-
-  async function getHaiPhotoUploads(form){
-    const input=form.querySelector('input[name="photoFiles"]');
-    const files=input ? Array.from(input.files||[]) : [];
-    if(files.length>3){ throw new Error('Please upload maximum 3 photos here. For more photos/videos, use the WhatsApp button.'); }
-    const uploads=[];
-    for(const file of files){
-      if(!String(file.type||'').startsWith('image/')){ throw new Error('Only image files can be uploaded here. Please send videos through WhatsApp.'); }
-      if(file.size>4*1024*1024){ throw new Error(file.name+' is larger than 4 MB. Please send larger files through WhatsApp.'); }
-      const dataUrl=await readFileAsDataUrl(file);
-      const parts=dataUrl.split(',');
-      uploads.push({
-        name:file.name,
-        mimeType:file.type||'image/jpeg',
-        size:file.size,
-        base64:parts.length>1?parts[1]:dataUrl
-      });
-    }
-    return uploads;
-  }
-
-  async function submitHaiFeedback(form){
-    if(!form.checkValidity()){
-      form.reportValidity();
-      showStatus(form,'err','Please add your name, rating, message, and sharing permission.');
-      return;
-    }
-    let photoUploads=[];
-    try{ photoUploads=await getHaiPhotoUploads(form); }
-    catch(err){ showStatus(form,'err',err.message); return; }
-    const fd=new FormData(form);
-    fd.delete('photoFiles');
-    const data=Object.fromEntries(fd.entries());
-    data.feedbackType='hai-garmi-feedback';
-    data.submissionType='Hai Garmi Event Feedback';
-    data.campaignId='hai-garmi-2026';
-    data.eventName='Hai Garmi! Summer Dance Showcase';
-    data.phone='';
-    data.email='';
-    data.adults='0';
-    data.kids='0';
-    data.feedbackMessage=String(data.message||'').trim();
-    data.photoUploadCount=photoUploads.length;
-    data.photoUploads=photoUploads;
-    data.message=buildHaiFeedbackMessage(data);
-    data.pageUrl=window.location.href;
-    const submit=form.querySelector('button[type="submit"]');
-    if(submit){ submit.disabled=true; submit.textContent='Sending...'; }
-    showStatus(form,'ok',photoUploads.length ? 'Sending your feedback and photo(s)...' : 'Sending your Hai Garmi feedback...');
-    try{
-      await fetch(HAI_SCRIPT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});
-      form.reset();
-      showStatus(form,'ok',photoUploads.length ? 'Thank you — your rating, memory, and photo(s) were sent to Master.' : 'Thank you — your Hai Garmi rating and memory were sent to Master.');
-      if(submit){ submit.textContent='Sent ✓'; }
-    }catch(err){
-      showStatus(form,'err','Submission did not complete. Please try again, or WhatsApp Master at 613-218-9417.');
-      if(submit){ submit.disabled=false; submit.textContent='Send Hai Garmi Feedback'; }
-    }
   }
 
   async function submitJosh(form){
@@ -5513,20 +5403,12 @@ document.addEventListener('DOMContentLoaded', function () {
   document.addEventListener('click',function(e){
     const openBtn=e.target.closest('[data-open-event]');
     if(openBtn){ e.preventDefault(); openEvent(openBtn.getAttribute('data-open-event')); return; }
+    if(e.target.closest('[data-close-event]')){ hideModal(); return; }
     if(e.target.closest('[data-explore]')){ e.preventDefault(); hideModal(); return; }
     if(e.target.closest('[data-show-picker]')){ e.preventDefault(); showPicker(); return; }
-    const soundBtn=e.target.closest('[data-sound]');
-    if(soundBtn){
-      e.preventDefault();
-      const v=modal.querySelector('video');
-      if(v){ v.muted=false; v.volume=1; v.play().catch(()=>{}); soundBtn.textContent='🔊 Sound On'; }
-      return;
-    }
   });
 
   document.addEventListener('submit',function(e){
-    const haiForm=e.target.closest('[data-hai-feedback]');
-    if(haiForm){ e.preventDefault(); submitHaiFeedback(haiForm); return; }
     const joshForm=e.target.closest('[data-josh-form]');
     if(joshForm){ e.preventDefault(); submitJosh(joshForm); return; }
   });
@@ -5537,7 +5419,6 @@ document.addEventListener('DOMContentLoaded', function () {
   document.getElementById('dvV60JoshTop').addEventListener('click',()=>openEvent('josh'));
   document.getElementById('dvV60ExploreTop').addEventListener('click',hideModal);
 
-  window.dansvillaV60OpenHaiGarmi=()=>openEvent('hai');
   window.dansvillaV60OpenJosh=()=>openEvent('josh');
   window.dansvillaV60OpenEventPicker=showPicker;
   setTimeout(()=>openEvent('josh'),750);
