@@ -5206,6 +5206,7 @@ document.addEventListener('DOMContentLoaded', function () {
   .dv-v60-teaser{display:grid;grid-template-columns:1.05fr .95fr;gap:0;min-height:560px}
   .dv-v60-media{padding:58px 24px 24px;background:radial-gradient(circle at top left,rgba(255,215,0,.25),transparent 34%),radial-gradient(circle at bottom right,rgba(255,45,142,.16),transparent 35%)}
   .dv-v60-photo,.dv-v60-video{width:100%;border-radius:18px;display:block;background:#000;border:1px solid rgba(255,255,255,.13);box-shadow:0 18px 45px rgba(0,0,0,.45);max-height:430px;object-fit:contain}
+  .dv-v60-sound[aria-pressed='true']{background:rgba(0,245,255,.25)}
   .dv-v60-sound{margin-top:12px;width:100%;border:1px solid rgba(0,245,255,.38);background:rgba(0,245,255,.12);color:#e0fbff;border-radius:12px;padding:12px 14px;font-weight:900;letter-spacing:.7px;cursor:pointer;text-transform:uppercase}
   .dv-v60-info{padding:62px 26px 28px;border-left:1px solid rgba(255,215,0,.16);background:rgba(255,255,255,.035);display:flex;flex-direction:column;justify-content:center}
   .dv-v60-pill{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;border:1px solid rgba(255,215,0,.4);background:rgba(255,215,0,.12);color:#ffd700;border-radius:999px;padding:8px 12px;font-size:.72rem;font-weight:900;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
@@ -5278,15 +5279,17 @@ document.addEventListener('DOMContentLoaded', function () {
     date:'Sunday, January 24, 2027', place:'Kailash Mital Theatre, Carleton University, Ottawa',
     title:'JOSH — The Dancetrotter', pill:'Upcoming · Student Showcase · Register Interest',
     desc:'A student dance showcase celebrating Indian culture and cinema.',
-    flyer:'josh-dancetrotter-flyer.jpg?v=20270124', script:JOSH_SCRIPT,
+    flyer:'josh-dancetrotter-flyer.jpg?v=20270124',
+    video:'josh-dancetrotter-teaser.mp4?v=20261203', script:JOSH_SCRIPT,
     submitText:'Register Interest'
   };
 
   function esc(v){ return String(v||'').replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m])); }
   function showModal(){ modal.classList.add('show'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
-  function hideModal(){ modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+  function hideModal(){ content.querySelector('video')?.pause(); modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
 
   function showPicker(){
+    content.querySelector('video')?.pause();
     content.innerHTML=`
       <div class="dv-v60-picker">
         <h3>Events at Dansvilla</h3>
@@ -5323,11 +5326,13 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function openJosh(){
+    content.querySelector('video')?.pause();
     const ev=JOSH;
     content.innerHTML=`
       <div class="dv-v60-teaser">
         <div class="dv-v60-media">
-          <img class="dv-v60-photo" src="${ev.flyer}" alt="JOSH — The Dancetrotter showcase poster" width="1254" height="1254">
+          <video class="dv-v60-video" src="${ev.video}" poster="${ev.flyer}" aria-label="JOSH — The Dancetrotter teaser" autoplay muted playsinline loop controls></video>
+          <button type="button" class="dv-v60-sound" aria-pressed="false">🔊 Teaser sound</button>
         </div>
         <div class="dv-v60-info">
           <div class="dv-v60-pill">${ev.icon} ${esc(ev.pill)}</div>
@@ -5349,6 +5354,16 @@ document.addEventListener('DOMContentLoaded', function () {
           <button type="button" class="dv-v60-secondary" data-show-picker>See All Events</button>
         </div>
       </div>`;
+    const video=content.querySelector('video');
+    const sound=content.querySelector('.dv-v60-sound');
+    video.addEventListener('volumechange',()=>sound.setAttribute('aria-pressed', String(!video.muted && video.volume > 0)));
+    sound.addEventListener('click',()=>{
+      video.muted=sound.getAttribute('aria-pressed') === 'true';
+      if(!video.muted){
+        if(video.volume === 0) video.volume=1;
+        video.play().catch(()=>{});
+      }
+    });
     showModal();
   }
 
