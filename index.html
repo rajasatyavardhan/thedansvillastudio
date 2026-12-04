@@ -414,6 +414,8 @@
   .batch-info { flex: 1; }
   .batch-name { font-weight: 700; font-size: 0.82rem; }
   .batch-age { font-size: 0.72rem; color: var(--muted); }
+  .batch-limit { display: block; width: fit-content; max-width:100%; margin-top:5px; padding:4px 7px; border:1px solid rgba(255,215,0,.45); border-radius:5px; background:rgba(255,215,0,.1); color:#ffd166; font-size:.68rem; font-weight:800; line-height:1.35; }
+  .batch-limit-callout { display:block; margin:12px 0; font-size:1rem; font-weight:800; color:#ffd166; line-height:1.45; }
   .wa-batch {
     background: #25d366; color: white;
     font-size: 0.65rem; font-weight: 700; letter-spacing: 1px;
@@ -3218,6 +3220,7 @@ nav{min-height:82px !important;}
   <div class="join-vibe-inner">
     <h1 class="hero-price-badge">Dance Classes in Barrhaven <span>· $15 per class</span></h1>
     <p>Dance classes for every age and every level — taught with energy, heart, and a little filmy magic by Chaitanya Master in Barrhaven, Nepean.</p>
+    <div class="batch-limit-callout">Small batches. Personal attention. Limited to 5 students per batch.</div>
     <div class="hero-btns">
       <a href="https://wa.me/16132189417?text=Hi%20Chaitanya%20Master%2C%20I'm%20interested%20in%20joining%20The%20Dansvilla%20Studio%20dance%20classes." target="_blank" class="btn-primary">Book Now</a>
       <a href="https://www.instagram.com/dansvilla_studio/" data-open-instagram-choice class="btn-outline">Instagram</a>
@@ -3346,8 +3349,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <!-- ── TICKER ── -->
 <div class="ticker">
   <div class="ticker-inner">
-    BOLLYWOOD &nbsp;·&nbsp; FREESTYLE FREAK &nbsp;·&nbsp; TOLLYWOOD &nbsp;·&nbsp; KOLLYWOOD &nbsp;·&nbsp; THE DANSVILLA STUDIO &nbsp;·&nbsp; $15 PER CLASS &nbsp;·&nbsp; BARRHAVEN · NEPEAN &nbsp;·&nbsp; LIMITED SPOTS &nbsp;·&nbsp;
-    BOLLYWOOD &nbsp;·&nbsp; FREESTYLE FREAK &nbsp;·&nbsp; TOLLYWOOD &nbsp;·&nbsp; KOLLYWOOD &nbsp;·&nbsp; THE DANSVILLA STUDIO &nbsp;·&nbsp; $15 PER CLASS &nbsp;·&nbsp; BARRHAVEN · NEPEAN &nbsp;·&nbsp; LIMITED SPOTS &nbsp;·&nbsp;
+    BOLLYWOOD &nbsp;·&nbsp; FREESTYLE FREAK &nbsp;·&nbsp; TOLLYWOOD &nbsp;·&nbsp; KOLLYWOOD &nbsp;·&nbsp; THE DANSVILLA STUDIO &nbsp;·&nbsp; $15 PER CLASS &nbsp;·&nbsp; BARRHAVEN · NEPEAN &nbsp;·&nbsp; 5 STUDENTS PER BATCH &nbsp;·&nbsp;
+    BOLLYWOOD &nbsp;·&nbsp; FREESTYLE FREAK &nbsp;·&nbsp; TOLLYWOOD &nbsp;·&nbsp; KOLLYWOOD &nbsp;·&nbsp; THE DANSVILLA STUDIO &nbsp;·&nbsp; $15 PER CLASS &nbsp;·&nbsp; BARRHAVEN · NEPEAN &nbsp;·&nbsp; 5 STUDENTS PER BATCH &nbsp;·&nbsp;
   </div>
 </div>
 
@@ -3357,6 +3360,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="section-label">Class Schedule</div>
     <h2 class="section-title">DANCE WITH US</h2>
     <p class="section-sub">Choose the exact batch, view details, pick a pricing option, and WhatsApp Chaitanya Master with everything already filled in.</p>
+    <div class="batch-limit-callout">Limited to 5 students per batch — more individual attention and focused learning.</div>
 
     <div class="schedule-grid">
 
@@ -3372,17 +3376,17 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="schedule-batches">
           <div class="batch-row">
             <div class="batch-time">5–6 PM</div>
-            <div class="batch-info"><div class="batch-name">Tiny Tots</div><div class="batch-age">Ages 3–7 yrs</div></div>
+            <div class="batch-info"><div class="batch-name">Tiny Tots</div><div class="batch-age">Ages 3–7 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch class-detail-btn" data-class="mon-tiny">More Info</button>
           </div>
           <div class="batch-row">
             <div class="batch-time">6–7 PM</div>
-            <div class="batch-info"><div class="batch-name">Juniors</div><div class="batch-age">Ages 8–12 yrs</div></div>
+            <div class="batch-info"><div class="batch-name">Juniors</div><div class="batch-age">Ages 8–12 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch class-detail-btn" data-class="mon-juniors">More Info</button>
           </div>
           <div class="batch-row">
             <div class="batch-time">7–8 PM</div>
-            <div class="batch-info"><div class="batch-name">Teens & Adults</div><div class="batch-age">Ages 13+ yrs</div></div>
+            <div class="batch-info"><div class="batch-name">Teens & Adults</div><div class="batch-age">Ages 13+ yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch class-detail-btn" data-class="mon-teens">More Info</button>
           </div>
         </div>
@@ -3400,12 +3404,12 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="schedule-batches">
           <div class="batch-row">
             <div class="batch-time">5–6 PM</div>
-            <div class="batch-info"><div class="batch-name">Tiny Tots Freestyle Freak</div><div class="batch-age">Ages 3–7 yrs</div></div>
+            <div class="batch-info"><div class="batch-name">Tiny Tots Freestyle Freak</div><div class="batch-age">Ages 3–7 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch class-detail-btn" data-class="thu-tiny">More Info</button>
           </div>
           <div class="batch-row">
             <div class="batch-time">6–7 PM</div>
-            <div class="batch-info"><div class="batch-name">Juniors Freestyle Freak</div><div class="batch-age">Ages 8–12 yrs</div></div>
+            <div class="batch-info"><div class="batch-name">Juniors Freestyle Freak</div><div class="batch-age">Ages 8–12 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch class-detail-btn" data-class="thu-juniors">More Info</button>
           </div>
           <div class="weekend-note">Thursday Freestyle Freak · Tiny Tots & Juniors</div>
@@ -3425,7 +3429,7 @@ document.addEventListener('DOMContentLoaded', function () {
           <div class="desi-diva-badge">👑 Special Ladies Batch</div>
           <div class="batch-row">
             <div class="batch-time">7–8 PM</div>
-            <div class="batch-info"><div class="batch-name">Desi Diva</div><div class="batch-age">Ladies Batch · Feminine dance moves</div></div>
+            <div class="batch-info"><div class="batch-name">Desi Diva</div><div class="batch-age">Ladies Batch · Feminine dance moves</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch class-detail-btn" data-class="desi-diva">More Info</button>
           </div>
           <div class="desi-diva-note">✨ Move like a diva, feel like a queen — grace, confidence & filmy energy.</div>
@@ -3445,7 +3449,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="schedule-batches">
           <div class="batch-row">
             <div class="batch-time">6–7 PM</div>
-            <div class="batch-info"><div class="batch-name">Mom &amp; Me Dance Classes</div><div class="batch-age">Mother &amp; child only · Child ages 2–6 yrs</div></div>
+            <div class="batch-info"><div class="batch-name">Mom &amp; Me Dance Classes</div><div class="batch-age">Mother &amp; child only · Child ages 2–6 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div>
             <button type="button" class="wa-batch" data-enquiry-preset="mom-me">Register</button>
           </div>
           <div class="mom-me-note">Every Thursday · $50 per head for 4 classes · Bond with your child, dance together and create beautiful memories.</div>
@@ -3462,10 +3466,10 @@ document.addEventListener('DOMContentLoaded', function () {
           </div>
         </div>
         <div class="schedule-batches">
-          <div class="batch-row"><div class="batch-time">11 AM–12 PM</div><div class="batch-info"><div class="batch-name">Tiny Tots</div><div class="batch-age">Ages 3–7 yrs</div></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-tiny">More Info</button></div>
-          <div class="batch-row"><div class="batch-time">12–1 PM</div><div class="batch-info"><div class="batch-name">Juniors</div><div class="batch-age">Ages 8–12 yrs</div></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-juniors">More Info</button></div>
-          <div class="batch-row"><div class="batch-time">1–2 PM</div><div class="batch-info"><div class="batch-name">Teens & Adults</div><div class="batch-age">Beginner Friendly · 13+</div></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-beginner">More Info</button></div>
-          <div class="batch-row"><div class="batch-time">2–3 PM</div><div class="batch-info"><div class="batch-name">Teens & Adults</div><div class="batch-age">Advanced Choreo · 13+</div></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-advanced">More Info</button></div>
+          <div class="batch-row"><div class="batch-time">11 AM–12 PM</div><div class="batch-info"><div class="batch-name">Tiny Tots</div><div class="batch-age">Ages 3–7 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-tiny">More Info</button></div>
+          <div class="batch-row"><div class="batch-time">12–1 PM</div><div class="batch-info"><div class="batch-name">Juniors</div><div class="batch-age">Ages 8–12 yrs</div><span class="batch-limit">Limited to 5 students per batch</span></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-juniors">More Info</button></div>
+          <div class="batch-row"><div class="batch-time">1–2 PM</div><div class="batch-info"><div class="batch-name">Teens & Adults</div><div class="batch-age">Beginner Friendly · 13+</div><span class="batch-limit">Limited to 5 students per batch</span></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-beginner">More Info</button></div>
+          <div class="batch-row"><div class="batch-time">2–3 PM</div><div class="batch-info"><div class="batch-name">Teens & Adults</div><div class="batch-age">Advanced Choreo · 13+</div><span class="batch-limit">Limited to 5 students per batch</span></div><button type="button" class="wa-batch class-detail-btn" data-class="sat-advanced">More Info</button></div>
           <div class="weekend-note">Saturday Freestyle Freak · All ages welcome</div>
         </div>
       </div>
@@ -3482,6 +3486,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="modal-kicker" id="modalKicker">Every Monday</div>
     <h3 id="modalTitle">Bollywood Burst</h3>
     <div class="modal-meta" id="modalMeta">Tiny Tots · Ages 3–7 yrs · 5–6 PM</div>
+    <span class="batch-limit">Limited to 5 students per batch</span>
     <p class="modal-desc" id="modalDesc"></p>
     <div class="modal-focus-wrap">
       <div class="modal-focus-title">Focus</div>
@@ -3617,6 +3622,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="section-label">Register / Enquire</div>
     <h2 class="section-title">FIND YOUR BEST BATCH</h2>
     <p class="section-sub">Choose what you need and we’ll guide you to the right class, plan, or event option. No payment is collected here.</p>
+    <div class="batch-limit-callout">Dance class batches are limited to 5 students. Enquire to confirm availability.</div>
 
     <div class="enquiry-layout">
       <div class="enquiry-copy">
