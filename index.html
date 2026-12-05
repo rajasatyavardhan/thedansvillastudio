@@ -3383,7 +3383,6 @@ document.addEventListener('DOMContentLoaded', function () {
     <h2 class="section-title">DANCE WITH US</h2>
     <p class="section-sub">Choose the exact batch, view details, pick a pricing option, and WhatsApp Chaitanya Master with everything already filled in.</p>
     <p class="section-sub">Small batches mean more individual attention. Each batch has up to five students.</p>
-    <p class="section-sub"><a href="/dance-classes/barrhaven">Explore the Barrhaven class guide</a></p>
 
     <div class="schedule-grid">
 
@@ -5291,6 +5290,8 @@ document.addEventListener('DOMContentLoaded', function () {
   const modal=document.getElementById('dvV60Modal');
   const content=document.getElementById('dvV60Content');
   const close=document.getElementById('dvV60Close');
+  let previousFocus;
+  let previousBodyOverflow;
 
   const JOSH={
     label:'JOSH — The Dancetrotter', short:'JOSH', icon:'🎬',
@@ -5304,8 +5305,26 @@ document.addEventListener('DOMContentLoaded', function () {
   };
 
   function esc(v){ return String(v||'').replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m])); }
-  function showModal(){ modal.classList.add('show'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
-  function hideModal(){ content.querySelector('video')?.pause(); modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+  function showModal(){
+    if(!modal.classList.contains('show')){
+      previousFocus = document.activeElement;
+      previousBodyOverflow = document.body.style.overflow;
+    }
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    close.focus({preventScroll:true});
+  }
+  function hideModal(){
+    if(!modal.classList.contains('show')) return;
+    content.querySelector('video')?.pause();
+    modal.classList.remove('show');
+    document.body.style.overflow = previousBodyOverflow;
+    const returnTarget = previousFocus?.isConnected && previousFocus !== document.body
+      ? previousFocus : document.getElementById('dvV60JoshTop');
+    returnTarget?.focus({preventScroll:true});
+    modal.setAttribute('aria-hidden','true');
+  }
 
   function showPicker(){
     content.querySelector('video')?.pause();
@@ -5452,7 +5471,24 @@ document.addEventListener('DOMContentLoaded', function () {
 
   close.addEventListener('click',handleClose);
   modal.addEventListener('click',e=>{ if(e.target===modal) handleClose(); });
-  document.addEventListener('keydown',e=>{ if(e.key==='Escape' && modal.classList.contains('show')) handleClose(); });
+  document.addEventListener('keydown', e => {
+    if(!modal.classList.contains('show')) return;
+    if(e.key === 'Escape'){
+      e.preventDefault();
+      handleClose();
+      return;
+    }
+    if(e.key !== 'Tab') return;
+    const stops = Array.from(modal.querySelectorAll('a[href], button, input, select, textarea, video[controls], [tabindex]'))
+      .filter(element => !element.disabled && element.tabIndex >= 0 && element.getClientRects().length);
+    const first = stops[0];
+    const last = stops[stops.length - 1];
+    const active = document.activeElement;
+    if(!modal.contains(active) || (e.shiftKey ? active === first : active === last)){
+      e.preventDefault();
+      (e.shiftKey ? last : first)?.focus();
+    }
+  });
   document.getElementById('dvV60JoshTop').addEventListener('click',()=>openEvent('josh'));
   document.getElementById('dvV60ExploreTop').addEventListener('click',hideModal);
 
