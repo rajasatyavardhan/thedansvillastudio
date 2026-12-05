@@ -13,9 +13,15 @@ export default async function handler(req, res) {
   if (submission.website) {
     return res.status(400).json({ success: false, error: "Invalid submission" });
   }
-  const scriptUrl = submission.campaignId === JOSH_CAMPAIGN_ID
-    ? JOSH_SCRIPT_URL
-    : process.env.GOOGLE_SCRIPT_URL;
+  const isJosh = submission.campaignId === JOSH_CAMPAIGN_ID;
+  if (isJosh) {
+    const email = typeof submission.email === 'string' ? submission.email.trim() : '';
+    if (email.length > 254 || !/^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/.test(email)) {
+      return res.status(400).json({ success: false, error: 'Enter a valid email to receive your JOSH confirmation.' });
+    }
+    submission.email = email;
+  }
+  const scriptUrl = isJosh ? JOSH_SCRIPT_URL : process.env.GOOGLE_SCRIPT_URL;
 
   try {
 

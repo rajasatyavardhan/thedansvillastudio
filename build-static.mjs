@@ -1,4 +1,4 @@
-import { mkdir, copyFile } from 'node:fs/promises';
+import { mkdir, copyFile, cp } from 'node:fs/promises';
 const files = [
   'index.html', 'student-profile.html', 'preview.jpg', 'robots.txt', 'sitemap.xml',
   'hai-garmi-flyer.jpg', 'hai-garmi-teaser.mp4', 'hai-garmi-thank-you-feedback.png',
@@ -6,5 +6,9 @@ const files = [
   'studio-mirror.png', 'studio-entrance.png', 'studio-backdrop.png', 'studio-corner.png'
 ];
 await mkdir('dist', { recursive: true });
-await Promise.all(files.map(file => copyFile(file, `dist/${file}`)));
-console.log(`Built Dansvilla V64: ${files.length} public files.`);
+await Promise.all([
+  ...files.map(file => copyFile(file, `dist/${file}`)),
+  cp('dance-classes', 'dist/dance-classes', { recursive: true }),
+  cp('optimized', 'dist/optimized', { recursive: true }),
+]);
+console.log('Built the Dansvilla Studio site.');
